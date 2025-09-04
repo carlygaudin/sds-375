@@ -1,0 +1,21 @@
+---
+title: "Carly Gaudin"
+image: "carly_pic.jpg"
+links:
+  - label: GitHub
+    url: "https://github.com/carlygaudin"
+output:
+  postcards::jolla
+---
+
+I am currently a senior at The University of Texas at Austin with a major in Statistics and Data Science, as well as a minor in Sociology and a Programming and Computation Certificate. My favorite things to do are discover new music, hang out outside, and read. 
+
+My favorite movies are:
+
+- The Parent Trap 
+- Juno 
+- Eternal Sunshine of a Spotless Mind 
+
+```{r}
+Sys.time()
+```
